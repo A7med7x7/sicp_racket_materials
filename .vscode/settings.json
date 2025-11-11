@@ -1,8 +1,0 @@
-{
-    "debug.javascript.autoAttachSmartPattern": [
-        "${workspaceFolder}/**",
-        "!**/node_modules/**",
-        "**/$KNOWN_TOOLS$/**",
-        "\"scheme\": \"racket\""
-    ]
-}
