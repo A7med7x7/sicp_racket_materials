@@ -15,7 +15,7 @@
 (define t-new
   (+ (* (- 1 lambda-ratio) t-old)
      (/ (* lambda-ratio t-old) k)))
-
+; 1.25x
 (displayln t-new)
 (define s (/ t-old t-new))
 (displayln s)
